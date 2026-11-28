@@ -1,0 +1,4 @@
+# 超过 GitHub 100 MB 单文件限制的 3 个文件，用 Git LFS 存储
+"2027美赛校内选拔试题/Problem A Dataset 2/pre-disaster optical images.zip" filter=lfs diff=lfs merge=lfs -text
+"2027美赛校内选拔试题/Problem B/Data.7z" filter=lfs diff=lfs merge=lfs -text
+"优秀论文/2025-2026美赛特等奖（O奖）论文集/2025-2026美赛特等奖（O奖）论文集/2025美赛特等奖（O奖）论文集/2025_MCM-ICM_Problems/2025_Problem_D_Data/2025_Problem_D_Data/edges_all.csv" filter=lfs diff=lfs merge=lfs -text
